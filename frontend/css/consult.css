@@ -1,0 +1,135 @@
+/* consult.css - Triad Care */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg,#f3fff6,#eef8f0);
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2e7d32;
+  color: #fff;
+  padding: 12px 28px;
+}
+.navbar h1 { margin: 0; font-size: 1.25rem; }
+.navbar nav a { color: #fff; text-decoration: none; margin-left: 18px; font-weight: 500; }
+.navbar nav a.active { text-decoration: underline; }
+
+/* container */
+.consult-container {
+  max-width: 900px;
+  margin: 36px auto;
+  background: #fff;
+  padding: 26px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+/* headings */
+.consult-container h2 { margin: 0 0 6px; color: #1b5e20; }
+.consult-container p { margin: 0 0 16px; color: #4a4a4a; }
+
+/* form */
+.consult-form { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 12px; }
+label { font-size: 0.9rem; color: #333; font-weight: 600; }
+input[type="text"], input[type="email"], input[type="date"], input[type="time"], textarea {
+  padding: 10px 12px;
+  border: 1px solid #d8e8d8;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fbfffb;
+}
+textarea { resize: vertical; min-height: 70px; }
+
+/* date/time row */
+.datetime-row {
+  display: flex;
+  gap: 12px;
+}
+.datetime-row > div { flex: 1; display: flex; flex-direction: column; gap: 6px; }
+
+/* button */
+.btn {
+  padding: 12px 14px;
+  background: #1b5e20;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:hover { background: #14521a; }
+
+/* result box */
+.result-box { margin-top: 12px; padding: 10px; border-radius: 8px; text-align: center; font-weight: 600; color: #1b5e20; }
+
+/* doctor panel */
+.doctor-panel { margin-top: 18px; padding: 14px; background: #f1fbf3; border-radius: 10px; }
+.doctor-list { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+/* doctor card */
+.doctor-card {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px; background: #fff; border-radius: 10px;
+  border: 1px solid #dbeedb;
+  box-shadow: 0 4px 10px rgba(2, 80, 30, 0.03);
+}
+.doctor-card img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.doctor-info { flex: 1; }
+.doctor-info h4 { margin: 0 0 4px; color: #14521a; }
+.doctor-info p { margin: 0; color: #555; font-size: 0.9rem; }
+.status { margin-top: 6px; font-weight: 700; font-size: 0.9rem; }
+.status.free { color: #0b6623; }
+.status.busy { color: #b71c1c; }
+
+.charge { font-weight: 700; color: #333; margin-right: 8px; }
+
+.request-btn {
+  background: #2e7d32; color: #fff; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer;
+}
+.request-btn[disabled] { opacity: 0.55; cursor: not-allowed; background: #9e9e9e; }
+
+/* helper */
+.hidden { display: none; }
+
+/* Responsive */
+@media (min-width: 800px) {
+  .doctor-list { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== Page Layout Fix ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Footer Styling ===== */
+footer {
+  text-align: center;
+  background-color: #3a7a3f;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+
+  margin-top: auto;   /* 🔥 pushes footer to bottom properly */
+}
+
+/* ===== Footer Links ===== */
+footer a,
+footer a:visited {
+  color: #c8f5d2;   /* same as landing page */
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

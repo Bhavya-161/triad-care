@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Consult - Triad Care</title>
+  <link rel="stylesheet" href="css/consult.css" />
+</head>
+<body>
+  <div class="navbar">
+    <h1>🩺 Triad Care</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="upload.html">Upload</a>
+      <a href="chatbot.html">Chatbot</a>
+      <a href="consult.html" class="active">Consult</a>
+      <a href="store.html">Store</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+
+  <section class="consult-container">
+    <h2>👨‍⚕️ Consult with Ayurvedic Experts</h2>
+    <p>Book an online consultation with certified Ayurvedic doctors via Zoom.</p>
+
+    <!-- Booking Form -->
+    <form id="consultForm" class="consult-form">
+      <label for="name">Full Name</label>
+      <input id="name" type="text" placeholder="Full name" required value="Bhavya Yadav" />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Email" required value="bhavyayadav161@gmail.com" />
+
+      <label for="symptom">Describe Your Symptoms</label>
+      <textarea id="symptom" rows="3" placeholder="e.g., Cold"></textarea>
+
+      <div class="datetime-row">
+        <div>
+          <label for="date">Choose Date</label>
+          <input id="date" type="date" required/>
+        </div>
+        <div>
+          <label for="time">Choose Time</label>
+          <input id="time" type="time" required/>
+        </div>
+      </div>
+
+      <button class="btn" type="submit">Search & Book Availability</button>
+    </form>
+
+    <!-- result message -->
+    <div id="resultBox" class="result-box"></div>
+
+    <!-- Doctor Panel (hidden until booking) -->
+    <div id="doctorPanel" class="doctor-panel hidden">
+      <h3>Available Ayurvedic Doctors</h3>
+      <div id="doctorList" class="doctor-list"></div>
+    </div>
+  </section>
+
+  <script src="js/consult.js"></script>
+
+  <footer>
+    <p>© 2025 Triad Care. All rights reserved.</p>
+    <p>Contact: <a href="mailto:founders@triadcare.com">founders@triadcare.com</a></p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f6fff8;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #3e8e41;
+  padding: 15px 40px;
+  color: white;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.navbar nav a.active {
+  text-decoration: underline;
+}
+
+.upload-section {
+  max-width: 600px;
+  margin: 100px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.upload-section h2 {
+  color: #388e3c;
+  margin-bottom: 10px;
+}
+
+.upload-section p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+input[type="file"] {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #388e3c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #2e7031;
+}
+
+.result-box {
+  margin-top: 20px;
+  background: #d9fdd3;
+  border-left: 5px solid #2e7031;
+  padding: 15px;
+  border-radius: 5px;
+  display: none;
+}
+
+input[type="file"] {
+  padding: 10px;
+  border: 1px dashed #388e3c;
+  border-radius: 6px;
+  width: 100%;
+  background: #f9fff9;
+}
+
+.result-box {
+  transition: all 0.3s ease;
+}
+
+.result-box.show {
+  display: block;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  text-align: center;
+  background-color: #3a7a3f;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+footer a {
+  color: #c8f5d2;   /* same light green as landing page */
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

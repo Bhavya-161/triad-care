@@ -1,0 +1,130 @@
+.about-container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.about-container h2 {
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.about-container p {
+  margin: 10px 0;
+  color: #444;
+}
+
+.about-container ul {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.about-container li {
+  margin: 8px 0;
+}
+
+/* ===== FULL PAGE STRUCTURE ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* Create vertical layout */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content should grow */
+main, section {
+  flex: 1;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: #2e7d32;
+  color: white;
+
+  padding: 15px 40px;   /* 🔥 increased from 30 → 40 */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  box-sizing: border-box;  /* 🔥 important */
+}
+
+/* Logo */
+/* .logo img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;  
+} */
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* 🔥 Increased size */
+.logo img {
+  width: 45px;     /* increased from 32 → 45 */
+  height: 45px;
+  object-fit: contain;
+}
+
+/* Optional: text alignment improvement */
+.logo span,
+.logo h1 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+
+
+/* Navigation links */
+.navbar nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover */
+.navbar nav a:hover {
+  text-decoration: underline;
+}
+
+/* Active page (About) */
+.navbar nav a.active {
+  border-bottom: 2px solid white;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background-color: #3a7a3f;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+/* Footer links */
+footer a,
+footer a:visited {
+  color: #c8f5d2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

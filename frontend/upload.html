@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload - Triad Care</title>
+  <link rel="stylesheet" href="css/upload.css">
+</head>
+<body>
+  <div class="navbar">
+    <h1>🩺 Triad Care</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="upload.html" class="active">Upload</a>
+      <a href="chatbot.html">Chatbot</a>
+      <a href="consult.html">Consult</a>
+      <a href="store.html">Store</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+
+  <div class="upload-section">
+    <h2>Upload File for AI Diagnosis</h2>
+    <p>Upload an image to detect possible skin conditions using our AI model.</p>
+
+    <!-- 🔥 Added required attribute -->
+    <input type="file" id="fileInput" name="file" accept="image/*" required>
+
+    <!-- 🔥 Added type="button" (extra safety) -->
+    <button type="button" class="btn" id="uploadBtn">Upload</button>
+
+    <!-- 🔥 Ensure it's hidden initially -->
+    <div class="result-box" id="resultBox" style="display: none;">
+      <p><strong>AI Prediction:</strong> <span id="prediction"></span></p>
+    </div>
+  </div>
+
+  <script src="js/upload.js"></script>
+
+   <footer>
+    <p>© 2025 Triad Care. All rights reserved.</p>
+    <p>Contact: <a href="mailto:founders@triadcare.com">founders@triadcare.com</a></p>
+  </footer>
+
+</body>
+</html>

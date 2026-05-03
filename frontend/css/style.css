@@ -1,0 +1,146 @@
+/* === Global Styles === */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f7fff9;
+  color: #333;
+}
+
+/* === Navbar === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3a7a3f;
+  padding: 15px 40px;
+  color: white;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  color: #d4edda;
+}
+
+/* === Hero Section === */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 80px 60px;
+  background: linear-gradient(135deg, #6fbf73, #388e3c);
+  color: white;
+}
+
+.hero-text {
+  flex: 1 1 400px;
+  padding-right: 20px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn.primary {
+  background: white;
+  color: #388e3c;
+  margin-right: 10px;
+}
+
+.btn.primary:hover {
+  background: #f0f0f0;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 10px;
+  background: white;
+  padding: 10px;
+}
+
+/* === Features Section === */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 60px 50px;
+  text-align: center;
+  background: #f1f8f3;
+}
+
+.feature {
+  background: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.feature h3 {
+  color: #388e3c;
+  margin-bottom: 10px;
+}
+
+/* === Footer === */
+footer {
+  text-align: center;
+  background-color: #3a7a3f;
+  color: white;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #c8f5d2;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
